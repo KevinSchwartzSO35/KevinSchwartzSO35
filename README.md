@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hey there, I'm KevinSchwartzSO35 🍕
 
-<!--
-**KevinSchwartzSO35/KevinSchwartzSO35** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Technical writer who enjoys baking
 
-Here are some ideas to get you started:
+I'm a technical writer. Ctrl+C, Ctrl+V enthusiast. Writing from Krakow.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Spoken languages
+
+- Speaks Estonian, Ukrainian & a bit of Swedish
+
+## About me
+
+- 🌱 Learning Latvian and Romanian
+- 🎯 Interested in automation and APIs
+- 🔭 Currently building a bot for personal use
+- 📍 Based in Krakow
+
+## Daily drivers
+
+- JavaScript
+- JavaScript & Node.js
+- HTML & CSS
+- SQL
+- Python & Flask
+- Elixir
+
+## Interests
+
+- automation
+- APIs
+- CLI design
+
+_Cheers!_
+
+---
+
+_First, solve the problem. Then, write the code. — John Johnson_
